@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet"
+    href="../css/07anotações.css">
+
+    <title>Anotações</title>
+
+</head>
+
+<body>
+
+
+<!-- LOGIN -->
+<nav class="login">
+
+    <a class="botlog" href="01login.html">
+
+        <i class="bi bi-person-circle"></i>
+
+    </a>
+
+</nav>
+
+
+
+<!-- MENU -->
+<nav class="barra-navegacao">
+
+    <div class="botmenu">
+
+        <a href="04geral.html">
+
+            <h3>HOME</h3>
+
+        </a>
+
+    </div>
+
+
+    <ul>
+
+        <li class="item-menu1">
+
+            <a href="05calendario.html">
+
+                <span>Calendário</span>
+
+            </a>
+
+        </li>
+
+
+        <li class="item-menu2">
+
+            <a href="06metas.html">
+
+                <span>Metas</span>
+
+            </a>
+
+        </li>
+
+
+        <li class="item-menu3">
+
+            <a href="07anotações.html">
+
+                <span>Anotações</span>
+
+            </a>
+
+        </li>
+
+    </ul>
+
+</nav>
+
+
+
+
+<!-- CONTEÚDO -->
+<main>
+
+
+    <h2>ANOTAÇÕES</h2>
+
+
+    <!-- CRIAR NOTA -->
+    <div class="criar-nota">
+
+        <input
+            type="text"
+            id="tituloNota"
+            placeholder="Título da nota"
+        >
+
+
+        <textarea
+            id="conteudoNota"
+            placeholder="Digite sua anotação..."
+        ></textarea>
+
+
+        <button onclick="criarNota()">
+
+            Criar Nota
+
+        </button>
+
+    </div>
+
+
+
+    <!-- LISTA -->
+    <div id="listaNotas"></div>
+
+
+</main>
+
+
+<script src="../js/07anotações.js"></script>
+
+</body>
+</html>

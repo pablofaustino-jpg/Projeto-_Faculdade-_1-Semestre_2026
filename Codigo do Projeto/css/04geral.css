@@ -1,0 +1,383 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+/* BODY */
+body{
+    background:#dcdcdc;
+}
+
+
+/* TOPO */
+.login{
+    position:absolute;
+    top:35px;
+    right:40px;
+    font-size:45px;
+}
+
+.botlog{
+    color:black;
+    text-decoration:none;
+}
+
+
+/* CONTAINER GERAL */
+#seção{
+
+    width:35%;
+
+    height: 20%;
+
+    margin:10%;
+
+    margin-left: 15%;
+
+    border:4px solid black;
+
+    background:#bdbdbd;
+
+    position:relative;
+
+}
+
+
+/* BARRA SUPERIOR */
+.barra-navegacao{
+
+    width:100%;
+
+    height:90px;
+
+    background:#a8d7e8;
+
+    border-bottom:4px solid black;
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+
+/* HOME */
+.botmenu{
+
+    margin-left:30px;
+
+}
+
+.botmenu a{
+
+    text-decoration:none;
+
+    color:black;
+
+}
+
+.botmenu h3{
+
+    font-size:45px;
+
+    font-weight:normal;
+
+}
+
+
+/* MENU LATERAL */
+.barra-navegacao ul{
+
+    position:absolute;
+
+    top:90px;
+
+    left:0;
+
+    width:200px;
+
+    height:calc(100% - 90px);
+
+    background:#a8d7e8;
+
+    border-right:4px solid black;
+
+    padding-top:30px;
+
+}
+
+
+/* ITENS MENU */
+.item-menu1,
+.item-menu2,
+.item-menu3{
+
+    list-style:none;
+
+    margin-bottom:35px;
+
+    margin-left:25px;
+
+}
+
+
+.item-menu1 a,
+.item-menu2 a,
+.item-menu3 a{
+
+    text-decoration:none;
+
+    color:black;
+
+    font-size:28px;
+
+}
+
+
+/* ÁREA CENTRAL */
+#conteudotrf{
+
+    margin-right:20px;
+
+    margin-top:-35%;
+
+    padding: 10px;
+
+}
+
+
+/* DATA */
+#dataAtual{
+
+    text-align:center;
+
+    margin-top:40px;
+
+    font-size:50px;
+
+    font-weight:normal;
+
+}
+
+
+/* MODAL */
+.modal{
+
+    width:700px;
+
+    margin-left: 115%;
+
+    border:4px solid black;
+
+    background:#d9d9d9;
+
+    padding:30px;
+
+}
+
+
+/* TÍTULO */
+.modal h2{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    font-size:35px;
+
+    font-weight:normal;
+
+}
+
+
+/* INPUT TEXTO */
+#tituloEvento{
+
+    width:75%;
+
+    height:40px;
+
+    border:4px solid black;
+
+    font-size:20px;
+
+    padding-left:10px;
+
+}
+
+
+/* INPUT HORA */
+#horaEvento{
+
+    width:120px;
+
+    height:40px;
+
+    border:4px solid black;
+
+    font-size:18px;
+
+    margin-left:10px;
+
+}
+
+
+/* BOTÃO */
+.botoes{
+
+    margin-top:25px;
+
+    text-align:right;
+
+}
+
+
+.botoes button{
+
+    width:220px;
+
+    height:45px;
+
+    border:none;
+
+    background:black;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+}
+
+
+.botoes button:hover{
+
+    background:#333;
+
+}
+
+
+/* LISTA */
+#caixadetarefas{
+
+    margin-top:30px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+/* TAREFA */
+.tarefa{
+
+    width: 100%;
+
+    min-height:55px;
+
+    border:4px solid black;
+
+    background:white;
+    
+    position: static;
+
+    display: flex;
+
+    align-items:center;
+
+    padding:10px;
+
+    gap:15px;
+
+    
+
+}
+
+
+/* CHECKBOX */
+.tarefa input[type="checkbox"]{
+
+    width:25px;
+
+    height:25px;
+
+}
+
+
+/* TEXTO */
+.tarefa span{
+
+    flex:1;
+
+    font-size:24px;
+
+}
+
+
+/* HORÁRIO */
+.tarefa small{
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+
+/* BOTÃO EXCLUIR */
+.tarefa button{
+
+    width:110px;
+
+    height:35px;
+
+    background:black;
+
+    color:white;
+
+    border:none;
+
+    cursor:pointer;
+
+}
+
+
+.tarefa button:hover{
+
+    background:#444;
+
+}
+#Days{
+    text-align:center;
+
+    margin-top:40px;
+
+    font-size:40px;
+
+    font-weight:normal;
+
+    display: block;
+}
+#hoje {
+    
+display: flex;
+margin-top: -5%;
+margin-left: 90%;
+font-size: 20px;
+
+}
+#ontem {
+
+display: flex;
+margin-top: -5%;
+margin-left: 5%;
+font-size: 20px;
+}

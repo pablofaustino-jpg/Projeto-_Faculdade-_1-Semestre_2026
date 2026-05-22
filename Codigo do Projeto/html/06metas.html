@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet"
+href="../css/06metas.css">
+
+<title>Metas</title>
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<nav class="login">
+
+    <a class="botlog" href="01login.html">
+
+        <i class="bi bi-person-circle"></i>
+
+    </a>
+
+</nav>
+
+
+
+<!-- MENU -->
+<nav class="barra-navegacao">
+
+    <div class="botmenu">
+
+        <a href="04geral.html">
+
+            <h3>HOME</h3>
+
+        </a>
+
+    </div>
+
+
+    <ul>
+
+        <li class="item-menu1">
+
+            <a href="05calendario.html">
+
+                <span class="txt-link1">
+                    Calendário
+                </span>
+
+            </a>
+
+        </li>
+
+
+        <li class="item-menu2">
+
+            <a href="06metas.html">
+
+                <span class="txt-link2">
+                    Metas
+                </span>
+
+            </a>
+
+        </li>
+
+
+        <li class="item-menu3">
+
+            <a href="07anotações.html">
+
+                <span class="txt-link3">
+                    Anotações
+                </span>
+
+            </a>
+
+        </li>
+
+    </ul>
+
+</nav>
+
+
+
+<!-- CONTEÚDO -->
+<main>
+
+    <h2>METAS</h2>
+
+
+    <div class="container-metas">
+
+
+        <div class="lista-metas">
+
+
+            <!-- INPUTS -->
+            <div class="input-topo">
+
+                <input
+                    type="text"
+                    id="metatxt"
+                    placeholder="Adicionar meta"
+                >
+
+
+                <input
+                    type="date"
+                    id="dataMeta"
+                >
+
+
+                <input
+                    type="time"
+                    id="horaMeta"
+                >
+
+
+                <button onclick="adicionarMeta()">
+
+                    Adicionar
+
+                </button>
+
+            </div>
+
+
+            <!-- LISTA -->
+            <div id="lista"></div>
+
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<script src="../js/06metas.js"></script>
+
+</body>
+</html>
